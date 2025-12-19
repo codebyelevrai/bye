@@ -1,0 +1,282 @@
+let projectName = "Bye Language Showcase"
+let author = "Bye Community"
+let year = 2025
+let magicNumber = 42
+
+python {
+    print("=" * 60)
+    print(f"🎯 {projectName}")
+    print(f"👤 Par {author}")
+    print(f"📅 Année {year}")
+    print("=" * 60)
+    
+    # Démonstration des capacités Python
+    print("\n🐍 PYTHON - Calculs et logique")
+    print(f"   Le nombre magique est {magicNumber}")
+    print(f"   Son carré est {magicNumber ** 2}")
+    print(f"   Sa racine carrée est {magicNumber ** 0.5:.2f}")
+    
+    # Fibonacci
+    fib = [0, 1]
+    for i in range(8):
+        fib.append(fib[-1] + fib[-2])
+    print(f"   Fibonacci (10): {fib[:10]}")
+}
+
+js {
+    console.log("\n🟨 JAVASCRIPT - Manipulation de données");
+    console.log(`   Projet: ${projectName}`);
+    console.log(`   Nombre magique: ${magicNumber}`);
+    
+    // Démonstration de fonctionnalités JS
+    const doubled = magicNumber * 2;
+    const tripled = magicNumber * 3;
+    console.log(`   Double: ${doubled}, Triple: ${tripled}`);
+    
+    // Array manipulation
+    const numbers = Array.from({length: 5}, (_, i) => magicNumber + i);
+    console.log(`   Série: [${numbers.join(', ')}]`);
+}
+
+html {
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>{projectName}</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="hero">
+            <h1>🎯 {projectName}</h1>
+            <p class="subtitle">Un langage pour tous les gouverner</p>
+            <p class="author">Par {author} • {year}</p>
+        </div>
+        
+        <div class="container">
+            <section class="feature">
+                <div class="icon">🐍</div>
+                <h2>Python</h2>
+                <p>Logique et calculs scientifiques</p>
+                <code>print(f"Nombre: {magicNumber}")</code>
+            </section>
+            
+            <section class="feature">
+                <div class="icon">🟨</div>
+                <h2>JavaScript</h2>
+                <p>Interactivité et manipulation de données</p>
+                <code>console.log(`Valeur: ${magicNumber}`);</code>
+            </section>
+            
+            <section class="feature">
+                <div class="icon">🌙</div>
+                <h2>Lua</h2>
+                <p>Scripting léger et rapide</p>
+                <code>print("Nombre: " .. {magicNumber})</code>
+            </section>
+            
+            <section class="feature">
+                <div class="icon">🎨</div>
+                <h2>HTML + CSS</h2>
+                <p>Interface et design</p>
+                <code>&lt;h1&gt;{projectName}&lt;/h1&gt;</code>
+            </section>
+        </div>
+        
+        <div class="stats">
+            <div class="stat">
+                <h3>5</h3>
+                <p>Langages</p>
+            </div>
+            <div class="stat">
+                <h3>1</h3>
+                <p>Fichier</p>
+            </div>
+            <div class="stat">
+                <h3>∞</h3>
+                <p>Possibilités</p>
+            </div>
+        </div>
+        
+        <footer>
+            <p>🚀 Le nombre magique est <strong>{magicNumber}</strong></p>
+            <p class="small">Créé avec Bye Language • {year}</p>
+        </footer>
+    </body>
+    </html>
+}
+
+css {
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: #333;
+        line-height: 1.6;
+    }
+    
+    .hero {
+        background: linear-gradient(135deg, rgba(255,255,255,0.95), rgba(255,255,255,0.85));
+        text-align: center;
+        padding: 80px 20px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    }
+    
+    .hero h1 {
+        font-size: 3.5em;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        margin-bottom: 20px;
+    }
+    
+    .subtitle {
+        font-size: 1.5em;
+        color: #555;
+        margin-bottom: 10px;
+        font-style: italic;
+    }
+    
+    .author {
+        color: #888;
+        font-size: 1.1em;
+    }
+    
+    .container {
+        max-width: 1200px;
+        margin: 60px auto;
+        padding: 0 20px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+    }
+    
+    .feature {
+        background: white;
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .feature:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+    }
+    
+    .icon {
+        font-size: 4em;
+        margin-bottom: 20px;
+    }
+    
+    .feature h2 {
+        color: #667eea;
+        margin-bottom: 15px;
+        font-size: 1.8em;
+    }
+    
+    .feature p {
+        color: #666;
+        margin-bottom: 20px;
+        font-size: 1.1em;
+    }
+    
+    .feature code {
+        display: block;
+        background: #f5f5f5;
+        padding: 15px;
+        border-radius: 8px;
+        font-family: 'Courier New', monospace;
+        color: #333;
+        font-size: 0.9em;
+        overflow-x: auto;
+    }
+    
+    .stats {
+        max-width: 1200px;
+        margin: 60px auto;
+        padding: 0 20px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+    }
+    
+    .stat {
+        background: rgba(255, 255, 255, 0.95);
+        padding: 40px;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    }
+    
+    .stat h3 {
+        font-size: 4em;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        margin-bottom: 10px;
+    }
+    
+    .stat p {
+        color: #666;
+        font-size: 1.2em;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+    }
+    
+    footer {
+        background: rgba(255, 255, 255, 0.95);
+        text-align: center;
+        padding: 40px 20px;
+        margin-top: 60px;
+        box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.2);
+    }
+    
+    footer p {
+        margin: 10px 0;
+        font-size: 1.2em;
+    }
+    
+    footer strong {
+        color: #667eea;
+        font-size: 1.5em;
+    }
+    
+    .small {
+        font-size: 0.9em !important;
+        color: #888;
+    }
+    
+    @media (max-width: 768px) {
+        .hero h1 {
+            font-size: 2.5em;
+        }
+        
+        .stats {
+            grid-template-columns: 1fr;
+        }
+    }
+}
+
+lua {
+    print("\n🌙 LUA - Scripting")
+    print("   Projet: " .. projectName)
+    print("   Nombre magique: " .. magicNumber)
+    print("   Quadruple: " .. (magicNumber * 4))
+    
+    -- Boucle de démonstration
+    print("   Compte à rebours:")
+    for i = 5, 1, -1 do
+        print("      " .. i .. "...")
+    end
+    print("   🚀 Décollage!")
+}

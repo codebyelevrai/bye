@@ -1,0 +1,60 @@
+let title = "Bye Language Demo"
+let x = 10
+let color = "blue"
+
+html {
+    <h1>{title}</h1>
+    <p>La valeur de x est: {x}</p>
+    <p>Couleur préférée: {color}</p>
+    <div class="box">
+        <p>Bye orchestre tous les langages!</p>
+    </div>
+}
+
+css {
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 40px;
+        margin: 0;
+    }
+    
+    h1 {
+        color: {color};
+        text-align: center;
+        font-size: 3em;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+    
+    .box {
+        background: rgba(255,255,255,0.1);
+        padding: 20px;
+        border-radius: 10px;
+        margin-top: 20px;
+    }
+    
+    p {
+        font-size: 1.2em;
+        line-height: 1.6;
+    }
+}
+
+python {
+    print("🐍 Python dit bonjour!")
+    print(f"   x = {x}")
+    print(f"   x * 2 = {x * 2}")
+    print(f"   Titre: {title}")
+}
+
+js {
+    console.log("🟨 JavaScript dit bonjour!");
+    console.log(`   x = ${x}`);
+    console.log(`   x + 5 = ${x + 5}`);
+}
+
+lua {
+    print("🌙 Lua dit bonjour!")
+    print("   x = " .. x)
+    print("   x + 10 = " .. (x + 10))
+}

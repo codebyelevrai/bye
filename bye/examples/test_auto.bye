@@ -1,0 +1,33 @@
+let titre = "Mon Site Web"
+let nom = "Alice"
+let age = 25
+
+html {
+    <h1>Profil de {nom}</h1>
+    <p>Âge: {age} ans</p>
+    <div class="card">
+        <h2>Bienvenue!</h2>
+        <p>Ceci est généré automatiquement avec la structure HTML complète.</p>
+    </div>
+}
+
+css {
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        color: white;
+        padding: 40px;
+    }
+    
+    h1 {
+        font-size: 2.5em;
+        margin-bottom: 20px;
+    }
+    
+    .card {
+        background: rgba(255, 255, 255, 0.1);
+        padding: 20px;
+        border-radius: 10px;
+        margin-top: 20px;
+    }
+}

@@ -1,0 +1,1130 @@
+let appName = "Bye Showcase"
+let author = "Bye Language Team"
+let version = "1.0"
+let year = 2025
+let primaryColor = "#6366f1"
+let secondaryColor = "#8b5cf6"
+let totalUsers = 1337
+let projectCount = 42
+
+python {
+    import math
+    import random
+    from datetime import datetime
+    
+    print("=" * 70)
+    print(f"🚀 {appName} v{version}")
+    print(f"👤 Créé par: {author}")
+    print("=" * 70)
+    
+    # Calculs Python avancés
+    print("\n🐍 PYTHON - Calculs scientifiques:")
+    
+    # Fibonacci
+    def fibonacci(n):
+        if n <= 1:
+            return n
+        return fibonacci(n-1) + fibonacci(n-2)
+    
+    print(f"   📊 Fibonacci(10) = {fibonacci(10)}")
+    
+    # Nombres premiers
+    def is_prime(n):
+        if n < 2:
+            return False
+        for i in range(2, int(math.sqrt(n)) + 1):
+            if n % i == 0:
+                return False
+        return True
+    
+    primes = [n for n in range(2, 50) if is_prime(n)]
+    print(f"   🔢 Premiers < 50: {len(primes)} nombres")
+    print(f"   📝 Liste: {primes[:10]}...")
+    
+    # Statistiques
+    data = [random.randint(1, 100) for _ in range(20)]
+    moyenne = sum(data) / len(data)
+    minimum = min(data)
+    maximum = max(data)
+    
+    print(f"\n   📈 Statistiques (20 valeurs aléatoires):")
+    print(f"      - Moyenne: {moyenne:.2f}")
+    print(f"      - Min: {minimum}, Max: {maximum}")
+    print(f"      - Somme: {sum(data)}")
+    
+    # Génération de données pour le graphique
+    months = ["Jan", "Fev", "Mar", "Avr", "Mai", "Jun"]
+    sales = [random.randint(5000, 15000) for _ in range(6)]
+    
+    print(f"\n   💰 Ventes mensuelles générées:")
+    for month, sale in zip(months, sales):
+        bar = "█" * (sale // 500)
+        print(f"      {month}: {sale:>6}€ {bar}")
+    
+    # Date et heure
+    now = datetime.now()
+    print(f"\n   🕐 Généré le: {now.strftime('%d/%m/%Y à %H:%M:%S')}")
+    
+    print(f"\n✅ Python: {len(primes)} calculs effectués")
+}
+
+html {
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="container">
+                <h1 class="logo">{appName}</h1>
+                <span class="version">v{version}</span>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h2>Démonstration Complète de Bye Language</h2>
+                <p class="subtitle">Python • JavaScript • Lua • HTML • CSS</p>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span class="stat-icon">👥</span>
+                        <h3 id="userCount">{totalUsers}</h3>
+                        <p>Utilisateurs</p>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-icon">📦</span>
+                        <h3 id="projectCount">{projectCount}</h3>
+                        <p>Projets</p>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-icon">⭐</span>
+                        <h3 id="rating">4.9</h3>
+                        <p>Note moyenne</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Python Section -->
+        <section class="section python-section">
+            <div class="container">
+                <div class="section-icon">🐍</div>
+                <h2>Python - Calculs Scientifiques</h2>
+                <div class="demo-box">
+                    <h3>Calculatrice Interactive</h3>
+                    <div class="calculator-simple">
+                        <input type="number" id="num1" placeholder="Nombre 1" value="10">
+                        <select id="operator">
+                            <option value="+">+</option>
+                            <option value="-">-</option>
+                            <option value="*">×</option>
+                            <option value="/">/</option>
+                            <option value="**">^</option>
+                        </select>
+                        <input type="number" id="num2" placeholder="Nombre 2" value="5">
+                        <button onclick="calculate()" class="btn-calc">=</button>
+                        <div class="result" id="calcResult">Résultat: 15</div>
+                    </div>
+                    <div class="code-preview">
+                        <code>Python peut faire: pow(2, 10) = 1024</code>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- JavaScript Section -->
+        <section class="section js-section">
+            <div class="container">
+                <div class="section-icon">📜</div>
+                <h2>JavaScript - Interactivité</h2>
+                <div class="demo-box">
+                    <h3>Animations & Effets</h3>
+                    <div class="interactive-demo">
+                        <button onclick="changeColor()" class="btn-action">Changer la couleur</button>
+                        <button onclick="addParticle()" class="btn-action">Ajouter une particule</button>
+                        <button onclick="showAlert()" class="btn-action">Alerte JS</button>
+                        <div id="particleContainer" class="particle-container"></div>
+                    </div>
+                    <div class="counter-demo">
+                        <h4>Compteur en temps réel</h4>
+                        <div class="counter" id="liveCounter">0</div>
+                        <div class="counter-controls">
+                            <button onclick="startCounter()" class="btn-sm">▶ Start</button>
+                            <button onclick="stopCounter()" class="btn-sm">⏸ Pause</button>
+                            <button onclick="resetCounter()" class="btn-sm">🔄 Reset</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lua Section -->
+        <section class="section lua-section">
+            <div class="container">
+                <div class="section-icon">🌙</div>
+                <h2>Lua - Logique de jeu</h2>
+                <div class="demo-box">
+                    <h3>Simulation de combat</h3>
+                    <div class="game-stats">
+                        <div class="player-card">
+                            <h4>🗡️ Héros</h4>
+                            <div class="stat-bar">
+                                <span>HP:</span>
+                                <div class="bar"><div class="bar-fill hero-hp" style="width: 100%"></div></div>
+                                <span id="heroHp">100</span>
+                            </div>
+                            <div class="stat-bar">
+                                <span>MP:</span>
+                                <div class="bar"><div class="bar-fill hero-mp" style="width: 80%"></div></div>
+                                <span id="heroMp">80</span>
+                            </div>
+                        </div>
+                        <div class="player-card">
+                            <h4>👹 Monstre</h4>
+                            <div class="stat-bar">
+                                <span>HP:</span>
+                                <div class="bar"><div class="bar-fill monster-hp" style="width: 100%"></div></div>
+                                <span id="monsterHp">150</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="code-preview">
+                        <code>Lua gère la logique: damage = attack * (1 - defense/100)</code>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CSS Section -->
+        <section class="section css-section">
+            <div class="container">
+                <div class="section-icon">🎨</div>
+                <h2>CSS - Design & Animations</h2>
+                <div class="demo-box">
+                    <h3>Effets visuels</h3>
+                    <div class="css-demo">
+                        <div class="animated-box box-1">Hover me!</div>
+                        <div class="animated-box box-2">Rotation</div>
+                        <div class="animated-box box-3">Scale</div>
+                        <div class="animated-box box-4">Bounce</div>
+                    </div>
+                    <div class="gradient-showcase">
+                        <div class="gradient-box" style="background: linear-gradient(135deg, {primaryColor}, {secondaryColor})">
+                            Gradient 1
+                        </div>
+                        <div class="gradient-box" style="background: linear-gradient(135deg, #ec4899, #f43f5e)">
+                            Gradient 2
+                        </div>
+                        <div class="gradient-box" style="background: linear-gradient(135deg, #10b981, #14b8a6)">
+                            Gradient 3
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Integration Section -->
+        <section class="section integration-section">
+            <div class="container">
+                <div class="section-icon">🔗</div>
+                <h2>Intégration Totale</h2>
+                <div class="demo-box">
+                    <h3>Tous les langages ensemble!</h3>
+                    <div class="integration-demo">
+                        <div class="lang-badge python-badge">🐍 Python</div>
+                        <span class="connector">→</span>
+                        <div class="lang-badge js-badge">📜 JavaScript</div>
+                        <span class="connector">→</span>
+                        <div class="lang-badge lua-badge">🌙 Lua</div>
+                        <span class="connector">→</span>
+                        <div class="lang-badge html-badge">📄 HTML</div>
+                        <span class="connector">→</span>
+                        <div class="lang-badge css-badge">🎨 CSS</div>
+                    </div>
+                    <p class="integration-desc">
+                        Bye Language orchestre tous ces langages en un seul fichier .bye!
+                        Variables partagées, exécution séquentielle, résultat unifié.
+                    </p>
+                    <div class="features-grid">
+                        <div class="feature">✅ Syntaxe simple</div>
+                        <div class="feature">✅ Variables globales</div>
+                        <div class="feature">✅ Interpolation automatique</div>
+                        <div class="feature">✅ Fichiers générés</div>
+                        <div class="feature">✅ Support clavier</div>
+                        <div class="feature">✅ Mode responsive</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Data Visualization -->
+        <section class="section chart-section">
+            <div class="container">
+                <div class="section-icon">📊</div>
+                <h2>Visualisation de Données</h2>
+                <div class="demo-box">
+                    <h3>Graphique interactif</h3>
+                    <div id="chart" class="chart"></div>
+                    <div class="chart-legend">
+                        <span><span class="legend-color" style="background: {primaryColor}"></span> Ventes 2024</span>
+                        <span><span class="legend-color" style="background: {secondaryColor}"></span> Objectif</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <p>&copy; {year} {appName} - Créé par {author}</p>
+                <p>Tous les langages en un seul fichier .bye 🚀</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- JavaScript intégré -->
+    <script>
+    console.log("🚀 {appName} - Chargement...");
+    
+    // Variables globales depuis Bye
+    const appName = "{appName}";
+    const totalUsers = {totalUsers};
+    const projectCount = {projectCount};
+    
+    // Calculatrice
+    function calculate() {
+        const num1 = parseFloat(document.getElementById('num1').value);
+        const num2 = parseFloat(document.getElementById('num2').value);
+        const operator = document.getElementById('operator').value;
+        let result;
+        
+        switch(operator) {
+            case '+': result = num1 + num2; break;
+            case '-': result = num1 - num2; break;
+            case '*': result = num1 * num2; break;
+            case '/': result = num2 !== 0 ? num1 / num2 : 'Erreur'; break;
+            case '**': result = Math.pow(num1, num2); break;
+            default: result = 0;
+        }
+        
+        document.getElementById('calcResult').textContent = 'Résultat: ' + result;
+    }
+    
+    // Changement de couleur aléatoire
+    const colors = ['#6366f1', '#8b5cf6', '#ec4899', '#f43f5e', '#10b981', '#14b8a6', '#f59e0b'];
+    function changeColor() {
+        const randomColor = colors[Math.floor(Math.random() * colors.length)];
+        document.querySelector('.js-section').style.background = randomColor + '15';
+        showNotification('Couleur changée! 🎨');
+    }
+    
+    // Particules
+    let particleId = 0;
+    function addParticle() {
+        const container = document.getElementById('particleContainer');
+        const particle = document.createElement('div');
+        particle.className = 'particle';
+        particle.style.left = Math.random() * 100 + '%';
+        particle.style.background = colors[Math.floor(Math.random() * colors.length)];
+        particle.textContent = ['⭐', '✨', '💫', '🌟'][Math.floor(Math.random() * 4)];
+        container.appendChild(particle);
+        
+        setTimeout(function() {
+            if (particle.parentNode) {
+                particle.parentNode.removeChild(particle);
+            }
+        }, 2000);
+    }
+    
+    // Alerte
+    function showAlert() {
+        showNotification('JavaScript fonctionne! 🎉');
+    }
+    
+    // Notification
+    function showNotification(message) {
+        const notification = document.createElement('div');
+        notification.className = 'notification';
+        notification.textContent = message;
+        document.body.appendChild(notification);
+        
+        setTimeout(function() {
+            notification.classList.add('show');
+        }, 10);
+        
+        setTimeout(function() {
+            notification.classList.remove('show');
+            setTimeout(function() {
+                if (notification.parentNode) {
+                    notification.parentNode.removeChild(notification);
+                }
+            }, 300);
+        }, 2000);
+    }
+    
+    // Compteur
+    let counterInterval;
+    let counterValue = 0;
+    
+    function startCounter() {
+        if (counterInterval) return;
+        counterInterval = setInterval(function() {
+            counterValue = counterValue + 1;
+            document.getElementById('liveCounter').textContent = counterValue;
+        }, 100);
+        showNotification('Compteur démarré! ▶️');
+    }
+    
+    function stopCounter() {
+        clearInterval(counterInterval);
+        counterInterval = null;
+        showNotification('Compteur en pause ⏸️');
+    }
+    
+    function resetCounter() {
+        stopCounter();
+        counterValue = 0;
+        document.getElementById('liveCounter').textContent = '0';
+        showNotification('Compteur réinitialisé 🔄');
+    }
+    
+    // Animation du compteur au chargement
+    function animateValue(id, start, end, duration) {
+        const element = document.getElementById(id);
+        const range = end - start;
+        const increment = range / (duration / 16);
+        let current = start;
+        
+        const timer = setInterval(function() {
+            current = current + increment;
+            if ((increment > 0 && current >= end) || (increment < 0 && current <= end)) {
+                current = end;
+                clearInterval(timer);
+            }
+            element.textContent = Math.floor(current);
+        }, 16);
+    }
+    
+    // Graphique simple
+    function drawChart() {
+        const chart = document.getElementById('chart');
+        const data = [65, 78, 85, 72, 90, 88];
+        const labels = ['Jan', 'Fev', 'Mar', 'Avr', 'Mai', 'Jun'];
+        const maxValue = Math.max.apply(null, data);
+        
+        let html = '';
+        let i = 0;
+        while (i < data.length) {
+            const height = (data[i] / maxValue) * 100;
+            html = html + '<div class="chart-bar">';
+            html = html + '<div class="bar-value">' + data[i] + '</div>';
+            html = html + '<div class="bar-fill" style="height: ' + height + '%; animation-delay: ' + (i * 0.1) + 's"></div>';
+            html = html + '<div class="bar-label">' + labels[i] + '</div>';
+            html = html + '</div>';
+            i = i + 1;
+        }
+        chart.innerHTML = html;
+    }
+    
+    // Initialisation
+    window.addEventListener('load', function() {
+        console.log('✅ Application chargée');
+        
+        // Animer les compteurs
+        animateValue('userCount', 0, totalUsers, 2000);
+        animateValue('projectCount', 0, projectCount, 2000);
+        
+        // Dessiner le graphique
+        setTimeout(drawChart, 500);
+        
+        // Calcul initial
+        calculate();
+        
+        showNotification('Bienvenue sur ' + appName + '! 👋');
+    });
+    
+    console.log('📊 Total utilisateurs: ' + totalUsers);
+    console.log('📦 Total projets: ' + projectCount);
+    </script>
+}
+
+css {
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    :root {
+        --primary: {primaryColor};
+        --secondary: {secondaryColor};
+        --dark: #1e293b;
+        --light: #f8fafc;
+        --white: #ffffff;
+        --gradient: linear-gradient(135deg, var(--primary), var(--secondary));
+    }
+
+    body {
+        font-family: 'Inter', sans-serif;
+        background: var(--light);
+        color: var(--dark);
+        line-height: 1.6;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    /* Header */
+    .header {
+        background: var(--gradient);
+        color: white;
+        padding: 20px 0;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    .header .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        font-size: 1.8rem;
+        font-weight: 800;
+    }
+
+    .version {
+        background: rgba(255, 255, 255, 0.2);
+        padding: 5px 15px;
+        border-radius: 20px;
+        font-size: 0.9rem;
+        font-weight: 600;
+    }
+
+    /* Hero */
+    .hero {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 80px 0;
+        text-align: center;
+    }
+
+    .hero h2 {
+        font-size: 3rem;
+        font-weight: 800;
+        margin-bottom: 15px;
+    }
+
+    .subtitle {
+        font-size: 1.3rem;
+        opacity: 0.9;
+        margin-bottom: 40px;
+    }
+
+    .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+        max-width: 800px;
+        margin: 0 auto;
+    }
+
+    .stat-card {
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(10px);
+        padding: 30px;
+        border-radius: 20px;
+        transition: all 0.3s;
+    }
+
+    .stat-card:hover {
+        transform: translateY(-10px);
+        background: rgba(255, 255, 255, 0.25);
+    }
+
+    .stat-icon {
+        font-size: 3rem;
+        display: block;
+        margin-bottom: 10px;
+    }
+
+    .stat-card h3 {
+        font-size: 2.5rem;
+        font-weight: 800;
+        margin-bottom: 5px;
+    }
+
+    .stat-card p {
+        opacity: 0.9;
+    }
+
+    /* Sections */
+    .section {
+        padding: 80px 0;
+    }
+
+    .python-section {
+        background: linear-gradient(135deg, #3776ab15, #ffd43b15);
+    }
+
+    .js-section {
+        background: linear-gradient(135deg, #f7df1e15, #00000015);
+    }
+
+    .lua-section {
+        background: linear-gradient(135deg, #000080 15, #ffffff15);
+    }
+
+    .css-section {
+        background: linear-gradient(135deg, #1572b615, #33a9dc15);
+    }
+
+    .integration-section {
+        background: var(--gradient);
+        color: white;
+    }
+
+    .chart-section {
+        background: var(--light);
+    }
+
+    .section-icon {
+        font-size: 4rem;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .section h2 {
+        font-size: 2.5rem;
+        text-align: center;
+        margin-bottom: 40px;
+        font-weight: 800;
+    }
+
+    /* Demo Box */
+    .demo-box {
+        background: white;
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        margin-bottom: 30px;
+    }
+
+    .demo-box h3 {
+        font-size: 1.8rem;
+        margin-bottom: 25px;
+        color: var(--primary);
+    }
+
+    /* Calculator */
+    .calculator-simple {
+        display: flex;
+        gap: 15px;
+        align-items: center;
+        flex-wrap: wrap;
+        margin-bottom: 20px;
+    }
+
+    .calculator-simple input,
+    .calculator-simple select {
+        padding: 15px;
+        border: 2px solid #e2e8f0;
+        border-radius: 10px;
+        font-size: 1.1rem;
+        font-family: inherit;
+    }
+
+    .calculator-simple input {
+        width: 150px;
+    }
+
+    .btn-calc {
+        background: var(--gradient);
+        color: white;
+        border: none;
+        padding: 15px 30px;
+        border-radius: 10px;
+        font-size: 1.2rem;
+        font-weight: 700;
+        cursor: pointer;
+        transition: all 0.3s;
+    }
+
+    .btn-calc:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 30px rgba(99, 102, 241, 0.3);
+    }
+
+    .result {
+        flex: 1 1 100%;
+        background: var(--light);
+        padding: 20px;
+        border-radius: 10px;
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: var(--primary);
+    }
+
+    /* Interactive Demo */
+    .interactive-demo {
+        margin-bottom: 30px;
+    }
+
+    .btn-action {
+        background: var(--primary);
+        color: white;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 10px;
+        font-weight: 600;
+        cursor: pointer;
+        margin: 5px;
+        transition: all 0.3s;
+    }
+
+    .btn-action:hover {
+        background: var(--secondary);
+        transform: scale(1.05);
+    }
+
+    .particle-container {
+        position: relative;
+        height: 150px;
+        background: var(--light);
+        border-radius: 10px;
+        margin-top: 20px;
+        overflow: hidden;
+    }
+
+    .particle {
+        position: absolute;
+        font-size: 2rem;
+        animation: particleFall 2s ease-in forwards;
+        pointer-events: none;
+    }
+
+    @keyframes particleFall {
+        0% {
+            top: -50px;
+            opacity: 1;
+        }
+        100% {
+            top: 100%;
+            opacity: 0;
+        }
+    }
+
+    /* Counter Demo */
+    .counter-demo {
+        background: var(--light);
+        padding: 30px;
+        border-radius: 15px;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .counter {
+        font-size: 4rem;
+        font-weight: 900;
+        color: var(--primary);
+        margin: 20px 0;
+        font-variant-numeric: tabular-nums;
+    }
+
+    .counter-controls {
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+    }
+
+    .btn-sm {
+        background: var(--gradient);
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 8px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s;
+    }
+
+    .btn-sm:hover {
+        transform: translateY(-2px);
+    }
+
+    /* Game Stats */
+    .game-stats {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        margin-bottom: 20px;
+    }
+
+    .player-card {
+        background: var(--light);
+        padding: 25px;
+        border-radius: 15px;
+    }
+
+    .player-card h4 {
+        font-size: 1.5rem;
+        margin-bottom: 15px;
+    }
+
+    .stat-bar {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 10px;
+    }
+
+    .stat-bar span:first-child {
+        font-weight: 600;
+        min-width: 40px;
+    }
+
+    .bar {
+        flex: 1;
+        height: 20px;
+        background: #e2e8f0;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    .bar-fill {
+        height: 100%;
+        transition: width 0.5s;
+    }
+
+    .hero-hp { background: linear-gradient(90deg, #10b981, #14b8a6); }
+    .hero-mp { background: linear-gradient(90deg, #3b82f6, #6366f1); }
+    .monster-hp { background: linear-gradient(90deg, #ef4444, #f43f5e); }
+
+    /* CSS Demo */
+    .css-demo {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        margin-bottom: 30px;
+    }
+
+    .animated-box {
+        background: var(--gradient);
+        color: white;
+        padding: 40px 20px;
+        border-radius: 15px;
+        text-align: center;
+        font-weight: 700;
+        cursor: pointer;
+        transition: all 0.3s;
+    }
+
+    .box-1:hover {
+        transform: scale(1.1);
+        box-shadow: 0 10px 40px rgba(99, 102, 241, 0.4);
+    }
+
+    .box-2:hover {
+        transform: rotate(360deg);
+    }
+
+    .box-3:hover {
+        transform: scale(1.2);
+    }
+
+    .box-4:hover {
+        animation: bounce 0.5s;
+    }
+
+    @keyframes bounce {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-20px); }
+    }
+
+    .gradient-showcase {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .gradient-box {
+        padding: 60px 20px;
+        border-radius: 15px;
+        text-align: center;
+        color: white;
+        font-weight: 700;
+        font-size: 1.2rem;
+    }
+
+    /* Integration Demo */
+    .integration-demo {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin: 40px 0;
+    }
+
+    .lang-badge {
+        padding: 15px 30px;
+        border-radius: 30px;
+        font-weight: 700;
+        font-size: 1.1rem;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+
+    .python-badge { background: linear-gradient(135deg, #3776ab, #ffd43b); }
+    .js-badge { background: linear-gradient(135deg, #f7df1e, #000000); }
+    .lua-badge { background: linear-gradient(135deg, #000080, #ffffff); color: white; }
+    .html-badge { background: linear-gradient(135deg, #e34c26, #f06529); color: white; }
+    .css-badge { background: linear-gradient(135deg, #1572b6, #33a9dc); color: white; }
+
+    .connector {
+        font-size: 2rem;
+        color: rgba(255, 255, 255, 0.5);
+    }
+
+    .integration-desc {
+        text-align: center;
+        font-size: 1.2rem;
+        margin: 30px 0;
+        opacity: 0.9;
+    }
+
+    .features-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+        margin-top: 30px;
+    }
+
+    .feature {
+        background: rgba(255, 255, 255, 0.15);
+        padding: 15px;
+        border-radius: 10px;
+        text-align: center;
+        font-weight: 600;
+    }
+
+    /* Chart */
+    .chart {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-around;
+        height: 300px;
+        background: var(--light);
+        padding: 20px;
+        border-radius: 15px;
+        margin-bottom: 20px;
+    }
+
+    .chart-bar {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 0 10px;
+    }
+
+    .bar-value {
+        font-weight: 700;
+        color: var(--primary);
+        margin-bottom: 10px;
+    }
+
+    .bar-fill {
+        width: 100%;
+        background: var(--gradient);
+        border-radius: 10px 10px 0 0;
+        animation: barGrow 1s ease-out forwards;
+        position: relative;
+    }
+
+    @keyframes barGrow {
+        from { height: 0; }
+    }
+
+    .bar-label {
+        margin-top: 10px;
+        font-weight: 600;
+        color: var(--dark);
+    }
+
+    .chart-legend {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    .legend-color {
+        display: inline-block;
+        width: 20px;
+        height: 20px;
+        border-radius: 5px;
+        margin-right: 8px;
+        vertical-align: middle;
+    }
+
+    /* Code Preview */
+    .code-preview {
+        background: var(--dark);
+        color: #10b981;
+        padding: 20px;
+        border-radius: 10px;
+        font-family: 'Courier New', monospace;
+        margin-top: 20px;
+    }
+
+    /* Notification */
+    .notification {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        background: var(--gradient);
+        color: white;
+        padding: 15px 25px;
+        border-radius: 10px;
+        box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        font-weight: 600;
+        z-index: 1000;
+        opacity: 0;
+        transform: translateX(400px);
+        transition: all 0.3s;
+    }
+
+    .notification.show {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    /* Footer */
+    .footer {
+        background: var(--dark);
+        color: white;
+        text-align: center;
+        padding: 40px 0;
+    }
+
+    .footer p {
+        margin: 5px 0;
+        opacity: 0.8;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .stats-grid,
+        .css-demo,
+        .gradient-showcase,
+        .features-grid,
+        .game-stats {
+            grid-template-columns: 1fr;
+        }
+
+        .hero h2 {
+            font-size: 2rem;
+        }
+
+        .calculator-simple {
+            flex-direction: column;
+        }
+
+        .calculator-simple input {
+            width: 100%;
+        }
+
+        .integration-demo {
+            flex-direction: column;
+        }
+
+        .connector {
+            transform: rotate(90deg);
+        }
+    }
+}
+
+lua {
+    -- Configuration du jeu
+    print("🌙 LUA - Logique de jeu")
+    print("------------------------")
+    
+    -- Définir les personnages
+    local hero = {
+        name = "Héros",
+        hp = 100,
+        max_hp = 100,
+        mp = 80,
+        max_mp = 100,
+        attack = 25,
+        defense = 15
+    }
+    
+    local monster = {
+        name = "Monstre",
+        hp = 150,
+        max_hp = 150,
+        attack = 20,
+        defense = 10
+    }
+    
+    -- Fonction de calcul des dégâts
+    function calculate_damage(attacker, defender)
+        local base_damage = attacker.attack
+        local defense_reduction = defender.defense / 100
+        local final_damage = math.floor(base_damage * (1 - defense_reduction))
+        return final_damage
+    end
+    
+    -- Simulation de combat
+    print("\n⚔️  Début du combat!")
+    print(string.format("%s (HP: %d) VS %s (HP: %d)", 
+        hero.name, hero.hp, monster.name, monster.hp))
+    
+    local turn = 1
+    while hero.hp > 0 and monster.hp > 0 and turn <= 5 do
+        print(string.format("\n--- Tour %d ---", turn))
+        
+        -- Attaque du héros
+        local damage_to_monster = calculate_damage(hero, monster)
+        monster.hp = monster.hp - damage_to_monster
+        if monster.hp < 0 then monster.hp = 0 end
+        
+        print(string.format("%s attaque! Dégâts: %d", hero.name, damage_to_monster))
+        print(string.format("%s HP: %d/%d", monster.name, monster.hp, monster.max_hp))
+        
+        if monster.hp <= 0 then
+            print(string.format("\n🎉 %s a vaincu le %s!", hero.name, monster.name))
+            break
+        end
+        
+        -- Attaque du monstre
+        local damage_to_hero = calculate_damage(monster, hero)
+        hero.hp = hero.hp - damage_to_hero
+        if hero.hp < 0 then hero.hp = 0 end
+        
+        print(string.format("%s contre-attaque! Dégâts: %d", monster.name, damage_to_hero))
+        print(string.format("%s HP: %d/%d", hero.name, hero.hp, hero.max_hp))
+        
+        if hero.hp <= 0 then
+            print(string.format("\n💀 %s a été vaincu...", hero.name))
+            break
+        end
+        
+        turn = turn + 1
+    end
+    
+    -- Statistiques finales
+    print("\n📊 Statistiques finales:")
+    print(string.format("   Héros: %d/%d HP", hero.hp, hero.max_hp))
+    print(string.format("   Monstre: %d/%d HP", monster.hp, monster.max_hp))
+    print(string.format("   Tours de combat: %d", turn - 1))
+    
+    -- Calcul d'XP
+    local xp_gained = math.floor(monster.max_hp / 2)
+    print(string.format("   💎 XP gagnés: %d", xp_gained))
+    
+    print("\n✅ Lua: Simulation terminée")
+}

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="polyglot-container">
+        <header class="header">
+            <h1>Bye Polyglot</h1>
+            <span class="version">v2.0</span>
+        </header>
+
+        <section class="hero">
+            <h2>9 Langages de Programmation</h2>
+            <p class="subtitle">Tous orchestrés par Bye Language!</p>
+        </section>
+
+        <section class="languages">
+            <div class="lang-card python">
+                <div class="lang-icon">🐍</div>
+                <h3>Python</h3>
+                <p>Science des données, IA, Web</p>
+                <div class="lang-code">print("Hello World")</div>
+            </div>
+
+            <div class="lang-card ruby">
+                <div class="lang-icon">💎</div>
+                <h3>Ruby</h3>
+                <p>Web, Automation, Scripts</p>
+                <div class="lang-code">puts "Hello World"</div>
+            </div>
+
+            <div class="lang-card php">
+                <div class="lang-icon">🐘</div>
+                <h3>PHP</h3>
+                <p>Web Backend, CMS, APIs</p>
+                <div class="lang-code">echo "Hello World";</div>
+            </div>
+
+            <div class="lang-card go">
+                <div class="lang-icon">🐹</div>
+                <h3>Go</h3>
+                <p>Cloud, Microservices, CLI</p>
+                <div class="lang-code">fmt.Println("Hello")</div>
+            </div>
+
+            <div class="lang-card rust">
+                <div class="lang-icon">🦀</div>
+                <h3>Rust</h3>
+                <p>Système, Performance, Sécurité</p>
+                <div class="lang-code">println!("Hello");</div>
+            </div>
+
+            <div class="lang-card lua">
+                <div class="lang-icon">🌙</div>
+                <h3>Lua</h3>
+                <p>Jeux, Scripting, Embedded</p>
+                <div class="lang-code">print("Hello World")</div>
+            </div>
+
+            <div class="lang-card js">
+                <div class="lang-icon">📜</div>
+                <h3>JavaScript</h3>
+                <p>Web, Frontend, Node.js</p>
+                <div class="lang-code">console.log("Hello")</div>
+            </div>
+
+            <div class="lang-card html">
+                <div class="lang-icon">📄</div>
+                <h3>HTML</h3>
+                <p>Structure, Contenu, Markup</p>
+                <div class="lang-code">&lt;h1&gt;Hello&lt;/h1&gt;</div>
+            </div>
+
+            <div class="lang-card css">
+                <div class="lang-icon">🎨</div>
+                <h3>CSS</h3>
+                <p>Style, Design, Animations</p>
+                <div class="lang-code">color: blue;</div>
+            </div>
+        </section>
+
+        <section class="demo">
+            <h2>Variables Partagées</h2>
+            <div class="variables">
+                <div class="var-item">
+                    <strong>appName:</strong> Bye Polyglot
+                </div>
+                <div class="var-item">
+                    <strong>number:</strong> 42
+                </div>
+                <div class="var-item">
+                    <strong>message:</strong> Hello from Bye!
+                </div>
+                <div class="var-item">
+                    <strong>pi:</strong> 3.14159
+                </div>
+            </div>
+            <p class="info">Ces variables sont accessibles dans TOUS les langages!</p>
+        </section>
+
+        <section class="stats">
+            <h2>Statistiques</h2>
+            <div class="stats-grid">
+                <div class="stat">
+                    <div class="stat-number">9</div>
+                    <div class="stat-label">Langages</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">1</div>
+                    <div class="stat-label">Fichier .bye</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">∞</div>
+                    <div class="stat-label">Possibilités</div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>&copy; 2025 Bye Polyglot - Le langage qui orchestre tous les autres</p>
+        </footer>
+    </div>
+
+    <script>
+    console.log("🚀 Bye Polyglot v2.0");
+    console.log("📜 JavaScript activé!");
+    
+    const message = "Hello from Bye!";
+    const number = 42;
+    
+    console.log("Message:", message);
+    console.log("Nombre:", number);
+    console.log("Nombre au cube:", Math.pow(number, 3));
+    
+    // Animation des cartes
+    const cards = document.querySelectorAll('.lang-card');
+    let delay = 0;
+    let i = 0;
+    while (i < cards.length) {
+        const card = cards[i];
+        card.style.animationDelay = delay + 's';
+        delay = delay + 0.1;
+        i = i + 1;
+    }
+    
+    // Compteur
+    let counter = 0;
+    setInterval(function() {
+        counter = counter + 1;
+        if (counter <= 100) {
+            const stats = document.querySelectorAll('.stat-number');
+            if (stats.length > 0) {
+                // Animation simple
+            }
+        }
+    }, 50);
+    
+    console.log("✅ JavaScript prêt!");
+    </script>
+</body>
+</html>

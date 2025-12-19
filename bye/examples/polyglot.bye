@@ -1,0 +1,567 @@
+let appName = "Bye Polyglot"
+let version = "2.0"
+let number = 42
+let message = "Hello from Bye!"
+let pi = 3.14159
+
+python {
+    print("=" * 60)
+    print("PYTHON")
+    print("=" * 60)
+    print(f"Message: {message}")
+    print(f"Nombre: {number}")
+    print(f"Carré de {number}: {number ** 2}")
+    print(f"Pi: {pi:.5f}")
+    
+    # Liste et compréhension
+    squares = [i**2 for i in range(1, 11)]
+    print(f"Carrés 1-10: {squares}")
+}
+
+ruby {
+    puts "=" * 60
+    puts "RUBY"
+    puts "=" * 60
+    puts "Message: #{message}"
+    puts "Nombre: #{number}"
+    
+    # Array et itération
+    (1..5).each do |i|
+        puts "  #{i} x #{number} = #{i * number}"
+    end
+    
+    # Hash
+    person = {name: "Ruby", age: 30, lang: "Ruby"}
+    puts "Personne: #{person}"
+}
+
+php {
+    echo str_repeat("=", 60) . "\n";
+    echo "PHP\n";
+    echo str_repeat("=", 60) . "\n";
+    echo "Message: $message\n";
+    echo "Nombre: $number\n";
+    
+    // Array
+    $fruits = array("Pomme", "Banane", "Orange");
+    echo "Fruits: " . implode(", ", $fruits) . "\n";
+    
+    // Fonction
+    function multiply($a, $b) {
+        return $a * $b;
+    }
+    
+    echo "10 x 5 = " . multiply(10, 5) . "\n";
+}
+
+go {
+    fmt.Println(strings.Repeat("=", 60))
+    fmt.Println("GO")
+    fmt.Println(strings.Repeat("=", 60))
+    fmt.Printf("Message: %s\n", message)
+    fmt.Printf("Nombre: %d\n", number)
+    
+    // Slice
+    numbers := []int{1, 2, 3, 4, 5}
+    sum := 0
+    for _, n := range numbers {
+        sum += n
+    }
+    fmt.Printf("Somme de %v = %d\n", numbers, sum)
+    
+    // Math
+    sqrt := math.Sqrt(float64(number))
+    fmt.Printf("Racine de %d = %.2f\n", number, sqrt)
+}
+
+rust {
+    println!("{}", "=".repeat(60));
+    println!("RUST");
+    println!("{}", "=".repeat(60));
+    println!("Message: {}", message);
+    println!("Nombre: {}", number);
+    
+    // Vector
+    let mut numbers: Vec<i32> = vec![1, 2, 3, 4, 5];
+    numbers.push(6);
+    println!("Vecteur: {:?}", numbers);
+    
+    // Calcul
+    let doubled = number * 2;
+    println!("{} x 2 = {}", number, doubled);
+    
+    // Match
+    match number {
+        42 => println!("La réponse à tout!"),
+        _ => println!("Un autre nombre"),
+    }
+}
+
+lua {
+    print(string.rep("=", 60))
+    print("LUA")
+    print(string.rep("=", 60))
+    print("Message: " .. message)
+    print("Nombre: " .. number)
+    
+    -- Table
+    local heroes = {"Mario", "Luigi", "Peach"}
+    for i, hero in ipairs(heroes) do
+        print("  Héros " .. i .. ": " .. hero)
+    end
+    
+    -- Fonction
+    function factorial(n)
+        if n <= 1 then
+            return 1
+        else
+            return n * factorial(n - 1)
+        end
+    end
+    
+    print("Factorielle de 5: " .. factorial(5))
+}
+
+html {
+    <div class="polyglot-container">
+        <header class="header">
+            <h1>{appName}</h1>
+            <span class="version">v{version}</span>
+        </header>
+
+        <section class="hero">
+            <h2>9 Langages de Programmation</h2>
+            <p class="subtitle">Tous orchestrés par Bye Language!</p>
+        </section>
+
+        <section class="languages">
+            <div class="lang-card python">
+                <div class="lang-icon">🐍</div>
+                <h3>Python</h3>
+                <p>Science des données, IA, Web</p>
+                <div class="lang-code">print("Hello World")</div>
+            </div>
+
+            <div class="lang-card ruby">
+                <div class="lang-icon">💎</div>
+                <h3>Ruby</h3>
+                <p>Web, Automation, Scripts</p>
+                <div class="lang-code">puts "Hello World"</div>
+            </div>
+
+            <div class="lang-card php">
+                <div class="lang-icon">🐘</div>
+                <h3>PHP</h3>
+                <p>Web Backend, CMS, APIs</p>
+                <div class="lang-code">echo "Hello World";</div>
+            </div>
+
+            <div class="lang-card go">
+                <div class="lang-icon">🐹</div>
+                <h3>Go</h3>
+                <p>Cloud, Microservices, CLI</p>
+                <div class="lang-code">fmt.Println("Hello")</div>
+            </div>
+
+            <div class="lang-card rust">
+                <div class="lang-icon">🦀</div>
+                <h3>Rust</h3>
+                <p>Système, Performance, Sécurité</p>
+                <div class="lang-code">println!("Hello");</div>
+            </div>
+
+            <div class="lang-card lua">
+                <div class="lang-icon">🌙</div>
+                <h3>Lua</h3>
+                <p>Jeux, Scripting, Embedded</p>
+                <div class="lang-code">print("Hello World")</div>
+            </div>
+
+            <div class="lang-card js">
+                <div class="lang-icon">📜</div>
+                <h3>JavaScript</h3>
+                <p>Web, Frontend, Node.js</p>
+                <div class="lang-code">console.log("Hello")</div>
+            </div>
+
+            <div class="lang-card html">
+                <div class="lang-icon">📄</div>
+                <h3>HTML</h3>
+                <p>Structure, Contenu, Markup</p>
+                <div class="lang-code">&lt;h1&gt;Hello&lt;/h1&gt;</div>
+            </div>
+
+            <div class="lang-card css">
+                <div class="lang-icon">🎨</div>
+                <h3>CSS</h3>
+                <p>Style, Design, Animations</p>
+                <div class="lang-code">color: blue;</div>
+            </div>
+        </section>
+
+        <section class="demo">
+            <h2>Variables Partagées</h2>
+            <div class="variables">
+                <div class="var-item">
+                    <strong>appName:</strong> {appName}
+                </div>
+                <div class="var-item">
+                    <strong>number:</strong> {number}
+                </div>
+                <div class="var-item">
+                    <strong>message:</strong> {message}
+                </div>
+                <div class="var-item">
+                    <strong>pi:</strong> {pi}
+                </div>
+            </div>
+            <p class="info">Ces variables sont accessibles dans TOUS les langages!</p>
+        </section>
+
+        <section class="stats">
+            <h2>Statistiques</h2>
+            <div class="stats-grid">
+                <div class="stat">
+                    <div class="stat-number">9</div>
+                    <div class="stat-label">Langages</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">1</div>
+                    <div class="stat-label">Fichier .bye</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">∞</div>
+                    <div class="stat-label">Possibilités</div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>&copy; 2025 {appName} - Le langage qui orchestre tous les autres</p>
+        </footer>
+    </div>
+
+    <script>
+    console.log("🚀 {appName} v{version}");
+    console.log("📜 JavaScript activé!");
+    
+    const message = "{message}";
+    const number = {number};
+    
+    console.log("Message:", message);
+    console.log("Nombre:", number);
+    console.log("Nombre au cube:", Math.pow(number, 3));
+    
+    // Animation des cartes
+    const cards = document.querySelectorAll('.lang-card');
+    let delay = 0;
+    let i = 0;
+    while (i < cards.length) {
+        const card = cards[i];
+        card.style.animationDelay = delay + 's';
+        delay = delay + 0.1;
+        i = i + 1;
+    }
+    
+    // Compteur
+    let counter = 0;
+    setInterval(function() {
+        counter = counter + 1;
+        if (counter <= 100) {
+            const stats = document.querySelectorAll('.stat-number');
+            if (stats.length > 0) {
+                // Animation simple
+            }
+        }
+    }, 50);
+    
+    console.log("✅ JavaScript prêt!");
+    </script>
+}
+
+css {
+    @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Inter:wght@400;600;800&display=swap');
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Inter', sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        color: #1e293b;
+    }
+
+    .polyglot-container {
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+
+    /* Header */
+    .header {
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(10px);
+        padding: 20px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .header h1 {
+        font-size: 2rem;
+        font-weight: 800;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+
+    .version {
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        color: white;
+        padding: 8px 20px;
+        border-radius: 25px;
+        font-weight: 600;
+        font-size: 0.9rem;
+    }
+
+    /* Hero */
+    .hero {
+        text-align: center;
+        padding: 80px 40px;
+        color: white;
+    }
+
+    .hero h2 {
+        font-size: 3.5rem;
+        font-weight: 900;
+        margin-bottom: 20px;
+        text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    .subtitle {
+        font-size: 1.5rem;
+        opacity: 0.95;
+    }
+
+    /* Languages Grid */
+    .languages {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+        padding: 40px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .lang-card {
+        background: white;
+        border-radius: 20px;
+        padding: 30px;
+        text-align: center;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        transition: all 0.3s;
+        animation: slideUp 0.6s ease-out backwards;
+    }
+
+    @keyframes slideUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .lang-card:hover {
+        transform: translateY(-10px) scale(1.02);
+        box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+    }
+
+    .lang-icon {
+        font-size: 4rem;
+        margin-bottom: 15px;
+        animation: bounce 2s infinite;
+    }
+
+    @keyframes bounce {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+    }
+
+    .lang-card h3 {
+        font-size: 1.8rem;
+        font-weight: 800;
+        margin-bottom: 10px;
+        color: #1e293b;
+    }
+
+    .lang-card p {
+        color: #64748b;
+        margin-bottom: 15px;
+        font-size: 1rem;
+    }
+
+    .lang-code {
+        background: #1e293b;
+        color: #10b981;
+        padding: 12px;
+        border-radius: 8px;
+        font-family: 'Fira Code', monospace;
+        font-size: 0.9rem;
+        overflow-x: auto;
+    }
+
+    /* Couleurs spécifiques */
+    .python { border-top: 5px solid #3776ab; }
+    .ruby { border-top: 5px solid #cc342d; }
+    .php { border-top: 5px solid #777bb4; }
+    .go { border-top: 5px solid #00add8; }
+    .rust { border-top: 5px solid #ce422b; }
+    .lua { border-top: 5px solid #000080; }
+    .js { border-top: 5px solid #f7df1e; }
+    .html { border-top: 5px solid #e34c26; }
+    .css { border-top: 5px solid #1572b6; }
+
+    /* Demo Section */
+    .demo {
+        background: white;
+        margin: 40px;
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    }
+
+    .demo h2 {
+        font-size: 2.5rem;
+        font-weight: 800;
+        text-align: center;
+        margin-bottom: 30px;
+        color: #1e293b;
+    }
+
+    .variables {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        margin-bottom: 30px;
+    }
+
+    .var-item {
+        background: #f8fafc;
+        padding: 20px;
+        border-radius: 12px;
+        border-left: 4px solid #667eea;
+        font-family: 'Fira Code', monospace;
+    }
+
+    .var-item strong {
+        color: #667eea;
+        display: block;
+        margin-bottom: 8px;
+    }
+
+    .info {
+        text-align: center;
+        color: #64748b;
+        font-size: 1.1rem;
+        padding: 20px;
+        background: #fef3c7;
+        border-radius: 10px;
+        border-left: 4px solid #f59e0b;
+    }
+
+    /* Stats */
+    .stats {
+        background: rgba(255, 255, 255, 0.95);
+        margin: 40px;
+        padding: 60px 40px;
+        border-radius: 20px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    }
+
+    .stats h2 {
+        font-size: 2.5rem;
+        font-weight: 800;
+        text-align: center;
+        margin-bottom: 40px;
+        color: #1e293b;
+    }
+
+    .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px;
+        max-width: 900px;
+        margin: 0 auto;
+    }
+
+    .stat {
+        text-align: center;
+        padding: 30px;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        border-radius: 20px;
+        color: white;
+        box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+        transition: all 0.3s;
+    }
+
+    .stat:hover {
+        transform: translateY(-10px) scale(1.05);
+    }
+
+    .stat-number {
+        font-size: 4rem;
+        font-weight: 900;
+        margin-bottom: 10px;
+    }
+
+    .stat-label {
+        font-size: 1.2rem;
+        opacity: 0.95;
+    }
+
+    /* Footer */
+    .footer {
+        background: rgba(30, 41, 59, 0.95);
+        color: white;
+        text-align: center;
+        padding: 40px;
+        margin-top: 40px;
+    }
+
+    .footer p {
+        font-size: 1.1rem;
+        opacity: 0.9;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+        .languages {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (max-width: 768px) {
+        .languages,
+        .variables,
+        .stats-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+        }
+
+        .header {
+            flex-direction: column;
+            gap: 15px;
+        }
+    }
+}

@@ -1,0 +1,54 @@
+let a = 15
+let b = 7
+
+python {
+    print("🔢 Calculateur Python")
+    print(f"   {a} + {b} = {a + b}")
+    print(f"   {a} - {b} = {a - b}")
+    print(f"   {a} * {b} = {a * b}")
+    print(f"   {a} / {b} = {a / b:.2f}")
+}
+
+js {
+    console.log("🔢 Calculateur JavaScript");
+    console.log(`   ${a} ** ${b} = ${Math.pow(a, b)}`);
+    console.log(`   sqrt(${a}) = ${Math.sqrt(a).toFixed(2)}`);
+}
+
+html {
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Calculateur</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>Calculateur Bye</h1>
+        <div class="result">
+            <p>{a} + {b} = 22</p>
+            <p>{a} × {b} = 105</p>
+        </div>
+    </body>
+    </html>
+}
+
+css {
+    body {
+        font-family: 'Courier New', monospace;
+        background: #1a1a2e;
+        color: #eee;
+        padding: 20px;
+    }
+    
+    h1 {
+        color: #00ff88;
+        text-align: center;
+    }
+    
+    .result {
+        background: #16213e;
+        padding: 20px;
+        border-left: 4px solid #00ff88;
+        font-size: 1.3em;
+    }
+}

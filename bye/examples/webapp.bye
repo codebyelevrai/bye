@@ -1,0 +1,202 @@
+let appName = "Task Manager"
+let primaryColor = "#6c5ce7"
+let secondaryColor = "#a29bfe"
+let version = 1.0
+
+python {
+    print(f"🚀 Génération de {appName} v{version}")
+    print(f"   Couleur principale: {primaryColor}")
+    print(f"   Couleur secondaire: {secondaryColor}")
+    
+    # Statistiques
+    tasks_count = 5
+    completed = 3
+    percentage = (completed / tasks_count) * 100
+    print(f"\n📊 Statistiques:")
+    print(f"   Total: {tasks_count} tâches")
+    print(f"   Complétées: {completed} ({percentage:.0f}%)")
+}
+
+html {
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>{appName}</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <header>
+                <h1>📝 {appName}</h1>
+                <p class="version">Version {version}</p>
+            </header>
+            
+            <div class="stats">
+                <div class="stat-card">
+                    <h3>5</h3>
+                    <p>Total</p>
+                </div>
+                <div class="stat-card">
+                    <h3>3</h3>
+                    <p>Complétées</p>
+                </div>
+                <div class="stat-card">
+                    <h3>60%</h3>
+                    <p>Progression</p>
+                </div>
+            </div>
+            
+            <div class="tasks">
+                <div class="task completed">
+                    <input type="checkbox" checked>
+                    <span>Apprendre Bye Language</span>
+                </div>
+                <div class="task completed">
+                    <input type="checkbox" checked>
+                    <span>Créer un fichier .bye</span>
+                </div>
+                <div class="task completed">
+                    <input type="checkbox" checked>
+                    <span>Tester les différents langages</span>
+                </div>
+                <div class="task">
+                    <input type="checkbox">
+                    <span>Créer une application complète</span>
+                </div>
+                <div class="task">
+                    <input type="checkbox">
+                    <span>Partager avec la communauté</span>
+                </div>
+            </div>
+        </div>
+        
+        <script>
+            document.querySelectorAll('input[type="checkbox"]').forEach(checkbox => {
+                checkbox.addEventListener('change', function() {
+                    this.parentElement.classList.toggle('completed');
+                });
+            });
+        </script>
+    </body>
+    </html>
+}
+
+css {
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, {primaryColor} 0%, {secondaryColor} 100%);
+        min-height: 100vh;
+        padding: 40px 20px;
+    }
+    
+    .container {
+        max-width: 600px;
+        margin: 0 auto;
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        padding: 40px;
+    }
+    
+    header {
+        text-align: center;
+        margin-bottom: 40px;
+        padding-bottom: 20px;
+        border-bottom: 2px solid #eee;
+    }
+    
+    header h1 {
+        color: {primaryColor};
+        font-size: 2.5em;
+        margin-bottom: 10px;
+    }
+    
+    .version {
+        color: #666;
+        font-size: 0.9em;
+    }
+    
+    .stats {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        margin-bottom: 40px;
+    }
+    
+    .stat-card {
+        background: linear-gradient(135deg, {primaryColor}, {secondaryColor});
+        color: white;
+        padding: 20px;
+        border-radius: 15px;
+        text-align: center;
+        box-shadow: 0 5px 15px rgba(108, 92, 231, 0.3);
+    }
+    
+    .stat-card h3 {
+        font-size: 2em;
+        margin-bottom: 5px;
+    }
+    
+    .stat-card p {
+        font-size: 0.9em;
+        opacity: 0.9;
+    }
+    
+    .tasks {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .task {
+        display: flex;
+        align-items: center;
+        padding: 20px;
+        background: #f8f9fa;
+        border-radius: 12px;
+        transition: all 0.3s ease;
+        cursor: pointer;
+    }
+    
+    .task:hover {
+        background: #e9ecef;
+        transform: translateX(5px);
+    }
+    
+    .task.completed {
+        opacity: 0.6;
+    }
+    
+    .task.completed span {
+        text-decoration: line-through;
+    }
+    
+    .task input[type="checkbox"] {
+        width: 24px;
+        height: 24px;
+        margin-right: 15px;
+        cursor: pointer;
+        accent-color: {primaryColor};
+    }
+    
+    .task span {
+        flex: 1;
+        font-size: 1.1em;
+        color: #333;
+    }
+}
+
+js {
+    console.log("📝 Task Manager initialized");
+    console.log(`   App: ${appName}`);
+    console.log(`   Version: ${version}`);
+    console.log(`   Theme: ${primaryColor}`);
+}
